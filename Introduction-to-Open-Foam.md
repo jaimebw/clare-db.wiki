@@ -17,8 +17,16 @@ cp -r $FOAM_TUTORIALS/compressible/rhoSimpleFoam/aerofoilNACA0012 # tutorial wit
 Next step is to navigate to the dir. The dir will have many dirs, the important ones are ```system``` and ```constant```.
 ```System``` contains the control dicts for the simulations and ```constant``` contains the geometry files for the simulation.
 If the command: ```shell ./Allrun``` was to be executed, the simulation would start for the NACA0012 profile.
+To change the .stl file, you have to navigate to ```constant/geometry/``` and put your .stl file inside the dir. Then, you would have to change the blockMeshdict inside the ```system```dir to the one you have just added.
+```cpp
+ 50  geometry
+ 51 {
+ 52     aerofoil
+ 53     {
+ 54         type   triSurfaceMesh;
+ 55         file   "naca2412.stl"; \\ change this
+ 56     }
+ 57     cylinder
+ 58     { ...
 
-
-
-
-
+```
