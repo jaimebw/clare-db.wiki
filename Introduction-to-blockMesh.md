@@ -133,7 +133,3 @@ vertices
 );
 
 ```
-
-
-## Visualization of the mesh
-Once the blockMesh command is executed, it is necessary to create a file in the main directory called ```the_name_you_want.foam``` to visualize the mesh with [Paraview](https://www.paraview.org/)
