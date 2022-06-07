@@ -9,7 +9,8 @@ BlockMesh is in charge of creating the mesh that contains the airfoil, and posit
 ## Running the simulations
 
 To run the simulations it is necessary to [install Open Foam](https://develop.openfoam.com/Development/openfoam/-/wikis/precompiled) (it is recommended to install on a Linux env). 
-The run the next commands:
+
+Then run the next commands:
 ```shell
 mkdir -p $FOAM_RUN #creates dir for the running the simulations
 cp -r $FOAM_TUTORIALS/compressible/rhoSimpleFoam/aerofoilNACA0012 # tutorial with a 2D profile
