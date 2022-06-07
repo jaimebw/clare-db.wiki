@@ -30,3 +30,5 @@ To change the .stl file, you have to navigate to ```constant/geometry/``` and pu
  58     { ...
 
 ```
+## How to generate NACAXXXX .stl files
+In order to ease the generation of these files, a script is available inside the repository called ```naca4_stl_generator.py```. To create an stl, you just need to run the script : ```shell python3 naca4_stl_generator.py 0012 ```.
