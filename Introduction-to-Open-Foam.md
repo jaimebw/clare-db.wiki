@@ -1,0 +1,1 @@
+Open Foam is CFD an open-source CFD software that is widely used in many industries. It is made up of many different utilities that encompass everything that is necessary to run your own CFD simulations. The main "problem" of Open Foam is the steep learning curve, as it does not have a fancy interface like Fluent or other CFD applications.
