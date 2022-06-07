@@ -33,3 +33,7 @@ To change the .stl file, you have to navigate to ```constant/geometry/``` and pu
 ```
 ## How to generate NACAXXXX .stl files
 In order to ease the generation of these files, a [script](https://github.com/jaimebw/clare-db/blob/main/utils/naca4_stl_generator.py) is available inside the repository called ```naca4_stl_generator.py```. To create an stl, you just need to run the script : ```shell python3 naca4_stl_generator.py 0012 ```.
+
+
+## Visualization of the mesh
+Once the simulation is executed, it is necessary to create a file in the main directory called ```the_name_you_want.foam``` to visualize the mesh with [Paraview](https://www.paraview.org/)
