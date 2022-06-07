@@ -44,7 +44,9 @@ This list will be normally empty if you just want regular lines to be united.
 	* Vector with the number of cells required in each direction: creates the number of cells in each ```x1,x2,x3``` 
 	* Type and list of cell expansion ratio:
 		* The cell expansion ratio enables the mesh to be graded or refined in specified directions. The ratio is that of width of the end cell $\delta_e$ along one edge of a block to the width of the start cell $\delta_s$ along that edge.
-	![https://github.com/jaimebw/clare-db/tree/main/assets/imgs/mesh_grading.png]
+
+![Grading](https://github.com/jaimebw/clare-db/blob/main/assets/imgs/mesh_grading.png)
+
 Some examples can be found below:
 ```
 blocks
