@@ -135,3 +135,76 @@ vertices
 );
 
 ```
+## Example code: building a cube in blockMesh
+
+The next code builds a cubic mesh. It is recommend to fully understand this example.
+```cpp
+  1 /*--------------------------------*- C++ -*----------------------------------*\
+  2 | =========                 |                                                 |
+  3 | \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+  4 |  \\    /   O peration     | Version:  v2112                                 |
+  5 |   \\  /    A nd           | Website:  www.openfoam.com                      |
+  6 |    \\/     M anipulation  |                                                 |
+  7 \*---------------------------------------------------------------------------*/
+  8 FoamFile
+  9 {
+ 10     version     2.0;
+ 11     format      ascii;
+ 12     class       dictionary;
+ 13     object      blockMeshDict;
+ 14 }
+ 15
+ 16
+ 17 scale 100;
+ 18
+ 19 vertices (
+ 20         (0 0 0) // vertex 0
+ 21         (1 0 0) // vertex 1
+ 22         (0 1 0) //  2
+ 23         (1 1 0) // 3
+ 24         (0 0 1) // 4
+ 25         (1 0 1)
+ 26         (0 1 1)
+ 27         (1 1 1)// vertex 7
+ 28
+ 29 );
+ 30 edges
+ 31 ();
+ 32 blocks
+ 33 (
+ 34         hex (0 1 3 2  4 5 7 6) (10 10 10) simpleGrading (1 2 3)
+ 35 );
+ 36 boundary
+ 37 (
+ 38         inlet{ // entrada del flujo
+ 39                 type patch;
+ 40                 faces
+ 41                 (
+ 42                         (0 1 3 2) // regla de la mano derecha para ver la normal de la superficie
+ 43                 );
+ 44         }
+ 45         outlet{ // salida del flujo
+ 46                 type patch;
+ 47                 faces
+ 48                 (
+ 49                         (4 6 7 5) // regla de la mano derecha para ver la normal
+ 50                 );
+ 51         }
+ 52         bottom
+ 53         {
+ 54                 type symmetryPlane;
+ 55                 faces
+ 56                 (
+ 57                         (0 4 5 1)
+ 58                 );
+ 59         }
+ 60         top
+ 61         {
+ 62                 type symmetryPlane;
+ 63                 faces
+ 64                 (
+ 65                         (2 3 6 7)
+ 66                 );
+ 67         }
+ 68 );
+```
