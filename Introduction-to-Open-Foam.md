@@ -1,6 +1,6 @@
 ## Introduction
 Open Foam is an open-source CFD software that is widely used in many industries. It is made up of many different utilities that encompass everything that is necessary to run your own CFD simulations. The main "problem" of Open Foam is the steep learning curve, as it does not have a fancy interface like Fluent or other CFD applications.
-In this project, Open Foam is used to obtain the behaviors of fluids around 4 digits [NACA airfoils] (https://en.wikipedia.org/wiki/NACA_airfoil) in a wide parametric space.
+In this project, Open Foam is used to obtain the behaviors of fluids around 4 digits [NACA airfoils](https://en.wikipedia.org/wiki/NACA_airfoil) in a wide parametric space.
 
 ## Tools used in the simulations
 The tools used utilities are [blockMesh](https://www.openfoam.com/documentation/user-guide/4-mesh-generation-and-conversion/4.3-mesh-generation-with-the-blockmesh-utility) and [snappyHexMesh](https://www.openfoam.com/documentation/guides/latest/doc/guide-meshing-snappyhexmesh.html).
