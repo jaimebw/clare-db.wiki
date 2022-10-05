@@ -53,6 +53,6 @@ simpleCoeffs
 ```
 In order to run the decomposing, you may need to add the next line to run your ```Allrun``` after the meshing utilities.
 ```bash
-decomposePar
+mpiexec -np A*B*C $application -parallel
 ```
 
