@@ -51,7 +51,7 @@ simpleCoeffs
 // ************************************************************************* //
 
 ```
-In order to run the decomposing, you may need to add the next line to run your ```Allrun``` after the meshing utilities.
+In order to run the simulation in parallel, you need to add the next lines to run your ```Allrun``` after the meshing utilities.
 ```bash
 XX=$(A*B*C)
 mpiexec -np $XX $application -parallel
